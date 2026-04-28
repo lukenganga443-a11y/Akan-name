@@ -24,10 +24,10 @@ Akan names come from Ghanaian culture where people are named according to the da
 
 ## BDD (Behavior-Driven Development)
 
- If the user enters a valid date and gender → the correct Akan name is shown
- If the user enters an invalid day (e.g. 32) → an alert is shown
- If the user enters an invalid month (e.g. 13) → an alert is shown
- If the user does not select gender → an alert is shown
+ If the user enters a valid date and gender - the correct Akan name is shown
+ If the user enters an invalid day (e.g. 32) - an alert is shown
+ If the user enters an invalid month (e.g. 13) - an alert is shown
+ If the user does not select gender - an alert is shown
 
 ---
 
