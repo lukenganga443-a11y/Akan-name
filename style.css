@@ -6,21 +6,15 @@ body {
   padding: 0;
 }
 
-
 .header {
   text-align: center;
   padding: 20px;
-}
-
-.header h1 {
-  margin-bottom: 5px;
 }
 
 .header p {
   color: #bbb;
   font-size: 14px;
 }
-
 
 .container {
   width: 300px;
@@ -71,7 +65,6 @@ button:hover {
 #result {
   margin-top: 15px;
   font-weight: bold;
-
   color: #9ad1ff;
 }
 
@@ -80,5 +73,4 @@ button:hover {
   padding: 15px;
   font-size: 12px;
   color: #aaa;
-  margin-top: 20px;
 }
