@@ -29,7 +29,14 @@ body {
 .desc {
   font-size: 13px;
   color: #ccc;
+  margin-bottom: 8px;
+}
+
+.desc2 {
+  font-size: 13px;
+  color: #aaa;
   margin-bottom: 15px;
+  line-height: 1.4;
 }
 
 input {
