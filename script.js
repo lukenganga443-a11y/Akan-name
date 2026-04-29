@@ -15,6 +15,10 @@ document.getElementById("akanForm").addEventListener("submit", function(e) {
     alert("Invalid month");
     return;
   }
+  if (year <1900 || year > 2026) {
+    alert("invalid year");
+    return;
+  }
 
   if (gender !== "male" && gender !== "female") {
     alert("Please type 'male' or 'female'");
